@@ -1,0 +1,15 @@
+{
+  "src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/HaveISucc.lean": "7faaba85744efdc8bb56c4bced1681f17d20f5abe5e15a985b82b316a9650949",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/ListHeightUnfold.lean": "779f1e77eefe747111577b26263c4fc428bced5d954221b39a3469fbe574f547",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremEstimates/SingletonNonemptyCard.lean": "b7f08f68950c9a9277405043b5d3a564b16635a962b2039d15f6f6b12778004a",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/ArithmeticRoth.lean": "3a8a419334a59f13ba67d2022e9aeefc19940fe13ad08ef4ca5f02ff1c1849ff",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/ComputableConditionCondition.lean": "c613a95808dd90916f7d27a279bed89d965f243dae9c56237e7037054f8857c7",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/FinitePlaceMult.lean": "1a66e56c1e685073c679ef8a6cb1810f5b315b07a192fe6fc142f3b451a84fab",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/MatrixIdentity.lean": "9d8eb68a810c028cc48bc7445e28b0bd21f4d508a6119ff8f0fbac21853bc6c7",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/ProjectiveVarietiesGeneralTypeCase.lean": "26d6ba5fad4bd4e268714868885f0548eb7a534668b6dee4a75754ee8bfe3d66",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/SingleBound.lean": "cf14de4ec0ec39dc356bd08788c96bb1a1e0b6db2a502ef652b79df5c67683ca",
+  "src/P/AbcPolynomialMethod/SubspaceTheoremHeights/SuccEmbMemUniv.lean": "4780709168c1c6837f61f08246979715a2e848858ec0841a515c2f6fac98cd36",
+  "src/P/EffectiveHeightBounds/FormHeights/ComputableComputableCondition.lean": "3b2d0e9af40e6c7eb16a3d5eeb582f691d79224d49f8352cb2fe9eebc6988845",
+  "src/P/EffectiveHeightBounds/FormHeights/InfiniteNorm.lean": "04790e675a3ab968e476192f180e731ccd7f06454a5d938a8c4e4a2d421dc0f7",
+  "src/P/EffectiveHeightBounds/FormHeights/Kappa40.lean": "1bc9b2029025177f343367f745c3241493c11cc9f74d399c024be9894615d7b3"
+}
